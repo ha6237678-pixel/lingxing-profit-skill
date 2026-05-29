@@ -1,0 +1,7 @@
+interface:
+  display_name: "领星结算利润"
+  short_description: "按运营、运营组和日期范围查询本地领星结算利润项目。"
+  default_prompt: "Use $lingxing-profit to query settlement profit for a specified operator or group and date range."
+
+policy:
+  allow_implicit_invocation: true
